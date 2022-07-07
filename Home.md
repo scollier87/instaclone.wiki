@@ -6,7 +6,7 @@ Welcome to the instaclone wiki!
 
 Live Site
 
-MVP List
+[MVP List](https://github.com/scollier87/instaclone/wiki/MVP-List.md)
 
 Wireframes
 
